@@ -143,6 +143,7 @@ LEETCODE-SOLUTIONS A comprehensive collection of LeetCode solutions covering Arr
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/vinash497/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/vinash497/leetcode-solutions/tree/master/0367-valid-perfect-square) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/vinash497/leetcode-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1201-ugly-number-iii](https://github.com/vinash497/leetcode-solutions/tree/master/1201-ugly-number-iii) |
@@ -255,4 +256,8 @@ LEETCODE-SOLUTIONS A comprehensive collection of LeetCode solutions covering Arr
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/vinash497/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vinash497/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/vinash497/leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
