@@ -57,6 +57,7 @@ LEETCODE-SOLUTIONS A comprehensive collection of LeetCode solutions covering Arr
 | [1254-number-of-closed-islands](https://github.com/vinash497/leetcode-solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/vinash497/leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/vinash497/leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/vinash497/leetcode-solutions/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/vinash497/leetcode-solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/vinash497/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vinash497/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -210,6 +211,7 @@ LEETCODE-SOLUTIONS A comprehensive collection of LeetCode solutions covering Arr
 ## Prefix Sum
 |  |
 | ------- |
+| [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/vinash497/leetcode-solutions/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/vinash497/leetcode-solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2256-minimum-average-difference](https://github.com/vinash497/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/vinash497/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
